@@ -20,6 +20,8 @@ export type AccountAvatarProps = {
 	hasAvatar?: boolean;
 	avatarUrl?: string;
 	size?: "small" | "large";
+	/** Show a neutral person icon while the real mailbox identity is still loading. */
+	placeholder?: boolean;
 	onAvatarError?: () => void;
 };
 
@@ -28,4 +30,8 @@ export type MailboxAccountRowProps = {
 	unread: number;
 	avatarUrl?: string;
 	onSelect: () => void;
+};
+
+export type AppsMenuProps = {
+	user: MailboxSelectorUser | null;
 };
